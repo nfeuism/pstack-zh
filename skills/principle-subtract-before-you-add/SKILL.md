@@ -1,6 +1,6 @@
 ---
+description: "计划新增、重构或重写时，先删除死代码、冗余校验与占位引用，再在简化基础上构建。"
 name: principle-subtract-before-you-add
-description: "Apply when sequencing an addition, refactor, or rewrite. Remove dead code, redundant validators, and stub references first, then build on the simpler base."
 disable-model-invocation: true
 ---
 

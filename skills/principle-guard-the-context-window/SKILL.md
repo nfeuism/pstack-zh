@@ -1,6 +1,6 @@
 ---
+description: "上下文将满时把批量输出交给子代理，主线程只保留摘要。"
 name: principle-guard-the-context-window
-description: "Apply when context is filling up: large outputs, long files, repeated reads, fan-out planning. Route bulk to subagents; keep summaries in the main thread, not raw payloads."
 disable-model-invocation: true
 ---
 

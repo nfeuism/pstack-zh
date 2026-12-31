@@ -1,6 +1,6 @@
 ---
+description: "重构、评估 diff 规模或想加抽象/分层/信号透传时，偏向删除与最小改动。"
 name: principle-laziness-protocol
-description: "Apply when refactoring, evaluating diff size, or tempted to add abstractions, layers, or signal threading. Bias toward deletion and the smallest change that solves the problem."
 disable-model-invocation: true
 ---
 

@@ -1,6 +1,6 @@
 ---
+description: "设计会在崩溃、重启、重试中运行的命令、生命周期步骤或处理循环时，收敛到同一最终状态。"
 name: principle-make-operations-idempotent
-description: "Apply when designing commands, lifecycle steps, or processing loops that run amid crashes, restarts, and retries. Converge to the same end state regardless of partial prior runs."
 disable-model-invocation: true
 ---
 

@@ -1,6 +1,6 @@
 ---
+description: "开启 poteto 严谨工作模式：简洁而详尽的回复、有意识地派生代理、去 AI 腔文案、简单代码和经过验证的工作。用于 /poteto-mode。"
 name: poteto-mode
-description: poteto 的代理工作风格：回复简洁而详尽、有意识地派生子代理、去除 AI 腔的文案、简单的代码，以及经过验证的工作。适用于 poteto、/poteto-mode，或要求以这种风格工作的场景。
 disable-model-invocation: true
 icon: crown
 color: yellow

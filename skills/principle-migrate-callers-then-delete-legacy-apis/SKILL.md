@@ -1,6 +1,6 @@
 ---
+description: "引入新内部 API 时，在同一次改动中迁移所有调用者并删除旧 API。"
 name: principle-migrate-callers-then-delete-legacy-apis
-description: "Apply when introducing a new internal API while old callers still exist. Migrate callers and delete the old API in the same wave instead of preserving compatibility layers."
 disable-model-invocation: true
 ---
 

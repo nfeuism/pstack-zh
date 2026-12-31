@@ -1,6 +1,6 @@
 ---
+description: "清理面向智能体的冗长规则文本，把可执行规则换成代码、类型、lint 和测试，减少 token 消耗。用于 /no-prose。"
 name: no-prose
-description: "Audit unstructured agent-facing prose, replace enforceable rules with code, types, lints, and tests, and prune remaining text by blinded ablation. Use for /no-prose."
 disable-model-invocation: true
 ---
 

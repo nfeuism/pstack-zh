@@ -1,6 +1,6 @@
 ---
+description: "定期审计并维护项目的验收技能与功能地图，最多提交一个经过证实的修正 PR。用于 /maintain-verification-skill。"
 name: maintain-verification-skill
-description: "Periodic pass that keeps a project's verification skill and feature map honest: parallel source readers per feature, one live session driving every feature, at most one PR of proven corrections. Use for /maintain-verification-skill or \"audit the verify skill\"."
 disable-model-invocation: true
 ---
 

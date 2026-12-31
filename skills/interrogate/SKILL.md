@@ -1,6 +1,6 @@
 ---
+description: "对抗式/多模型评审，挑刺找盲点，只保留经过运行证实的问题。用于 /interrogate、‘挑毛病’。"
 name: interrogate
-description: "Use for \"interrogate\", \"adversarial review\", \"multi-model review\", \"challenge this\", \"stress test this code\", \"find blind spots\", or \"tear this apart\". Adversaries try to break a change or design, and only findings proven by a run survive."
 disable-model-invocation: true
 ---
 

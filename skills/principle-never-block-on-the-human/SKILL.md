@@ -1,6 +1,6 @@
 ---
+description: "面对可逆工作想开口问‘要不要做 X’时使用，直接做并说明选择。"
 name: principle-never-block-on-the-human
-description: "Apply when tempted to ask 'should I do X?' on reversible work."
 disable-model-invocation: true
 ---
 

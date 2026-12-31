@@ -1,6 +1,6 @@
 ---
+description: "把你的大白话换成专业术语，并借用相邻领域成熟的表达重写描述。用于 /reframe。"
 name: reframe
-description: "Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them. Use for /reframe."
 disable-model-invocation: true
 ---
 

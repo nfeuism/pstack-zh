@@ -1,6 +1,6 @@
 ---
+description: "把新需求整合进既有设计时，假设它从第一天就是基础设计的一部分来重设计。"
 name: principle-redesign-from-first-principles
-description: "Apply when integrating a new requirement into an existing design."
 disable-model-invocation: true
 ---
 

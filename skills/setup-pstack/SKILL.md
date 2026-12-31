@@ -1,6 +1,6 @@
 ---
+description: "配置 pstack 各角色使用的模型与推理预算，自动检测可用模型并写入规则。用于 /setup-pstack。"
 name: setup-pstack
-description: Configure which models pstack uses per role and at what reasoning budget. Detects your available models and writes an always-applied rule that overrides the skill defaults. Use for /setup-pstack, "configure pstack models", "pstack budget", or changing pstack's model choices.
 ---
 
 # Setup pstack

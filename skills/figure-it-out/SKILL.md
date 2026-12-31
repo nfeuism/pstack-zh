@@ -1,6 +1,6 @@
 ---
+description: "没有更窄的 playbook 适配时，设计可审计的工作流程：大型迁移、多部分复杂改动或需要人审阅的长时间工作。用于 /figure-it-out。"
 name: figure-it-out
-description: "Design an auditable playbook when no narrower one fits: a large migration, an ambitious multi-part change, or work a human reviews after stepping away. Scales rigor to the task, runs a hypothesis loop, and logs decisions. Use for /figure-it-out or 'figure it out'."
 disable-model-invocation: true
 ---
 

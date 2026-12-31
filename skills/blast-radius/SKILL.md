@@ -1,6 +1,6 @@
 ---
+description: "发布前评估改动在 diff 之外可能破坏什么，并用真实运行证明安全性。用于‘影响范围’、评审不放心的小改动。"
 name: blast-radius
-description: "Find what a change could break somewhere else before it ships, beyond the diff, and prove the one fact it's safe because of by running real code instead of writing it up. Use for 'blast radius of X', 'what could this break', or reviewing a small diff you don't trust."
 disable-model-invocation: true
 ---
 

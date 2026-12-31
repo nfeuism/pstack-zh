@@ -5,6 +5,7 @@ set -euo pipefail
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 TARGETS=()
 OPENCODE_DIR=""
+CLAUDE_DIR=""
 
 add_target() {
   local dir="$1" t
@@ -23,13 +24,19 @@ detect() {
   fi
 }
 
-# OpenCode（额外安装 commands 与 agents）
+# OpenCode
 if [ -d "${HOME}/.config/opencode" ] || [ -d "${HOME}/.opencode" ] || command -v opencode >/dev/null 2>&1; then
   OPENCODE_DIR="${HOME}/.config/opencode"
+  add_target "${OPENCODE_DIR}/skills"
 fi
 
-# 各智能体的全局配置目录
-detect "${HOME}/.claude" claude
+# Claude Code
+if [ -d "${HOME}/.claude" ] || command -v claude >/dev/null 2>&1 || [ -d "${HOME}/.claude/skills" ]; then
+  CLAUDE_DIR="${HOME}/.claude"
+  add_target "${CLAUDE_DIR}/skills"
+fi
+
+# 其他智能体
 detect "${HOME}/.codex" codex
 detect "${HOME}/.cursor" cursor
 detect "${HOME}/.gemini" gemini
@@ -39,8 +46,10 @@ detect "${HOME}/.qwen" qwen
 detect "${HOME}/.kimi" kimi
 detect "${HOME}/.iflow" iflow
 
-# agentskills 通用目录：Orca、Codex、Amp 等遵循该标准的智能体都会读取
-add_target "${HOME}/.agents/skills"
+# 一个已知智能体都没检测到时，装到 agentskills 通用目录（Orca、Amp 等读取）
+if [ "${#TARGETS[@]}" -eq 0 ]; then
+  add_target "${HOME}/.agents/skills"
+fi
 
 # 安装 skills
 for dir in "${TARGETS[@]}"; do
@@ -53,13 +62,18 @@ for dir in "${TARGETS[@]}"; do
   echo "skills -> ${dir}"
 done
 
-# 安装 OpenCode 专用的 commands 与 agents
+# 安装 slash 命令（中文说明）
 if [ -n "$OPENCODE_DIR" ]; then
   mkdir -p "${OPENCODE_DIR}/commands" "${OPENCODE_DIR}/agents"
   cp "${REPO_DIR}"/commands/*.md "${OPENCODE_DIR}/commands/"
   cp "${REPO_DIR}"/agents/*.md "${OPENCODE_DIR}/agents/"
   echo "commands -> ${OPENCODE_DIR}/commands"
   echo "agents   -> ${OPENCODE_DIR}/agents"
+fi
+if [ -n "$CLAUDE_DIR" ]; then
+  mkdir -p "${CLAUDE_DIR}/commands"
+  cp "${REPO_DIR}"/commands/*.md "${CLAUDE_DIR}/commands/"
+  echo "commands -> ${CLAUDE_DIR}/commands"
 fi
 
 echo "安装完成。重启你的智能体后输入 /poteto-mode 即可使用。"

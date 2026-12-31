@@ -1,6 +1,6 @@
 ---
+description: "用大白话和小图示补齐自上次发言以来本会话发生的变化，并列出所有等你决定的事项。用于 /ketchup。"
 name: ketchup
-description: "Catch the user up on what changed in this chat since their last message, in plain words and small visuals. List every item waiting on them with what they need to decide it from the reply alone. Use for /ketchup."
 disable-model-invocation: true
 ---
 

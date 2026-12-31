@@ -1,6 +1,6 @@
 ---
+description: "解释‘为什么这样设计’‘为什么选 Y’、设计动机、回归与复盘，给出有引用的说明。用于 /why；运行时行为用 how。"
 name: why
-description: "Use for 'why does X work this way', 'why we picked Y', design rationale, regressions, postmortems, or data-backed thresholds. Returns a cited read on decisions and tradeoffs. Use how for runtime behavior."
 disable-model-invocation: true
 ---
 

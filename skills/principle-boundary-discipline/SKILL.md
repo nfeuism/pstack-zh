@@ -1,6 +1,6 @@
 ---
+description: "接入校验、错误处理或框架适配器时使用。守卫放在系统边界，信任内部类型，业务逻辑保持纯函数。"
 name: principle-boundary-discipline
-description: "Apply when wiring validation, error handling, or framework adapters. Concentrate guards at system boundaries (CLI, config, network, external APIs); trust internal types and keep business logic in pure functions."
 disable-model-invocation: true
 ---
 

@@ -1,6 +1,6 @@
 ---
+description: "评审难以追踪的代码时，数清层数与隐藏状态，折叠单调用者包装，缩小可变作用域。"
 name: principle-minimize-reader-load
-description: "Apply when reviewing or shaping code that's hard to trace. Count layers between question and answer, and hidden state in the reader's head; collapse one-caller wrappers and shrink mutable scope."
 disable-model-invocation: true
 ---
 

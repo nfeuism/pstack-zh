@@ -1,6 +1,6 @@
 ---
+description: "产品、UX 或功能范围取舍时，优先用户愉悦而不是实现方便。"
 name: principle-experience-first
-description: "Apply when product, UX, or feature-scope tradeoffs come up. Choose user delight over implementation convenience; ship fewer polished features over more rough ones."
 disable-model-invocation: true
 ---
 

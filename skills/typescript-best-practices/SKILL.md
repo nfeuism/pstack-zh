@@ -1,6 +1,6 @@
 ---
+description: "TypeScript 最佳实践，读写 .ts 或 .tsx 文件时使用。"
 name: typescript-best-practices
-description: TypeScript best practices. Use when reading or editing any .ts or .tsx file.
 paths: ["**/*.ts", "**/*.tsx"]
 disable-model-invocation: true
 ---

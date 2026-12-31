@@ -1,6 +1,6 @@
 ---
+description: "测量前以及相信、报告或依据任何测得数字前，先找出限制因素并排除测错对象。"
 name: principle-explain-the-number
-description: "Apply before you measure, and before you trust, report, or act on a number you measured: a speedup, a regression, a throughput, a latency, or an eval result. Find what limits it, and rule out that it measured something other than the work you think."
 disable-model-invocation: true
 ---
 

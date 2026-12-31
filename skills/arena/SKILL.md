@@ -1,6 +1,6 @@
 ---
+description: "同一任务并行派生多个候选方案，选一个作为基础并移植其余方案的优点。用于 /arena、‘比一比’，或单次尝试容易锁死方向的复杂产物。"
 name: arena
-description: "Spawn N parallel candidates at the same task, pick a base, graft the strongest parts of the losers into it. Use for /arena, 'arena this', 'throw it in the arena', or when one attempt at a non-trivial artifact would lock in the wrong shape."
 disable-model-invocation: true
 ---
 

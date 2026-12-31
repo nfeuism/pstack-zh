@@ -1,6 +1,6 @@
 ---
+description: "并发参与者可能写同一文件、分支、键或状态对象时，先消除共享，再谈序列化。"
 name: principle-separate-before-serializing-shared-state
-description: "Apply when concurrent actors might write to the same file, branch, key, or state object. Eliminate the sharing first; serialize structurally only when one shared writer is a real invariant."
 disable-model-invocation: true
 ---
 

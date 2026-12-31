@@ -1,6 +1,6 @@
 ---
+description: "并行派生 N 个工作者，等待回收并汇总为一份报告。用于 /swarm、并行排查或探索。"
 name: swarm
-description: "Fan out N parallel workers, drain them, and return one report. Use for /swarm, 'swarm this', or parallel coverage, races, gauntlets, and exploration."
 disable-model-invocation: true
 ---
 

@@ -1,6 +1,6 @@
 ---
+description: "两个以上共享同一前提的修复都卡在同一关卡时使用。写下前提并直接验证，再写新修复。"
 name: principle-attack-the-premise
-description: "Apply when two or more fixes that share one premise have failed the same gate. Write the premise down and test it directly before you write another fix that assumes it."
 disable-model-invocation: true
 ---
 

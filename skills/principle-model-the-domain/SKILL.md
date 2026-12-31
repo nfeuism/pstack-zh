@@ -1,6 +1,6 @@
 ---
+description: "编写有状态逻辑，或代码分支多、多文件重复形态假设时，把领域编码进结构。"
 name: principle-model-the-domain
-description: "Apply when writing stateful logic, or when code branches a lot or repeats a shape assumption across files."
 disable-model-invocation: true
 ---
 

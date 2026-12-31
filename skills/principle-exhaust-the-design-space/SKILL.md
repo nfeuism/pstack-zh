@@ -1,6 +1,6 @@
 ---
+description: "面对没有先例的新交互或架构决策时，先做 2-3 个竞争原型并比较再定。"
 name: principle-exhaust-the-design-space
-description: "Apply when facing a novel UI interaction or architectural decision with no precedent in the codebase. Build 2-3 competing prototypes and compare side by side before committing."
 disable-model-invocation: true
 ---
 

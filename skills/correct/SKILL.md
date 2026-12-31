@@ -1,6 +1,6 @@
 ---
+description: "找出智能体在本仓库反复犯的错误，并让错误不可能再发生（优先架构、类型、带修复提示的 lint、测试，最后文档）。用于 /correct。"
 name: correct
-description: "Find the mistakes agents keep repeating in this repo and make each one impossible. Try architecture first, then types, then a lint whose error names the fix, then a test, and write docs last. Prove each check fails on a real past mistake. Repeat this each time the operator corrects you. Use for /correct."
 disable-model-invocation: true
 ---
 

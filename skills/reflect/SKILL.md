@@ -1,6 +1,6 @@
 ---
+description: "从当前对话记录中提炼可长期保留的经验，并落到对现有技能的具体修改。用于 reflect。"
 name: reflect
-description: Mine the active transcript for durable learnings and route each to a concrete edit on an existing skill. Use when the user says reflect.
 disable-model-invocation: true
 ---
 

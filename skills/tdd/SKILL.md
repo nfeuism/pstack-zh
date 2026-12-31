@@ -1,6 +1,6 @@
 ---
+description: "仅在用户明确要求 TDD、失败测试或回归测试，或该 bug 有明显廉价的本地测试路径时使用。"
 name: tdd
-description: "Use only when the user explicitly asks for TDD, a failing test, or a regression test, OR when the bug has an obvious cheap local test target. Skip when the test path is unclear, expensive, integration-heavy, or not requested."
 disable-model-invocation: true
 ---
 

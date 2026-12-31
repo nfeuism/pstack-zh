@@ -1,6 +1,6 @@
 ---
+description: "为项目生成形式化验证技能，适用于并发、重试、状态机、解析器、不安全代码等测试覆盖不足的高风险代码。用于 /create-formal-verification-skill 或‘证明这个不变量’。"
 name: create-formal-verification-skill
-description: "Generate a project-local skill that formally verifies the code where a bug costs the most and tests reach the least, in any language, with whichever verification tool fits. Use for /create-formal-verification-skill, \"model-check this race\", \"prove this invariant\", or when concurrency, retries, state machines, parsers, or unsafe code need more than tests."
 disable-model-invocation: true
 ---
 

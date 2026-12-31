@@ -1,6 +1,6 @@
 ---
+description: "派出 Comment Sicko 清理注释，修复被采纳的问题，并为声称的约束提供结构化替代。"
 name: no-comments
-description: "Spawn Comment Sicko, fix accepted findings, and offer encodings for claimed constraints."
 disable-model-invocation: true
 ---
 
