@@ -24,32 +24,41 @@ detect() {
   fi
 }
 
-# OpenCode
-if [ -d "${HOME}/.config/opencode" ] || [ -d "${HOME}/.opencode" ] || command -v opencode >/dev/null 2>&1; then
-  OPENCODE_DIR="${HOME}/.config/opencode"
-  add_target "${OPENCODE_DIR}/skills"
-fi
-
-# Claude Code
-if [ -d "${HOME}/.claude" ] || command -v claude >/dev/null 2>&1 || [ -d "${HOME}/.claude/skills" ]; then
-  CLAUDE_DIR="${HOME}/.claude"
-  add_target "${CLAUDE_DIR}/skills"
-fi
-
-# 其他智能体
-detect "${HOME}/.codex" codex
-detect "${HOME}/.cursor" cursor
-detect "${HOME}/.gemini" gemini
-detect "${HOME}/.copilot" copilot
-detect "${HOME}/.codeium/windsurf" windsurf
-detect "${HOME}/.qwen" qwen
-detect "${HOME}/.kimi" kimi
-detect "${HOME}/.iflow" iflow
-
-# 一个已知智能体都没检测到时，装到 agentskills 通用目录（Orca、Amp 等读取）
-if [ "${#TARGETS[@]}" -eq 0 ]; then
+# 有 Orca 时统一装到 agentskills 通用目录：Orca 会扫描所有智能体的技能目录，装多份会显示重复来源
+if [ -d "${HOME}/.orca" ]; then
+  TARGETS=()
   add_target "${HOME}/.agents/skills"
+else
+  # OpenCode
+  if [ -d "${HOME}/.config/opencode" ] || [ -d "${HOME}/.opencode" ] || command -v opencode >/dev/null 2>&1; then
+    OPENCODE_DIR="${HOME}/.config/opencode"
+    add_target "${OPENCODE_DIR}/skills"
+  fi
+
+  # Claude Code
+  if [ -d "${HOME}/.claude" ] || command -v claude >/dev/null 2>&1 || [ -d "${HOME}/.claude/skills" ]; then
+    CLAUDE_DIR="${HOME}/.claude"
+    add_target "${CLAUDE_DIR}/skills"
+  fi
+
+  # 其他智能体
+  detect "${HOME}/.codex" codex
+  detect "${HOME}/.cursor" cursor
+  detect "${HOME}/.gemini" gemini
+  detect "${HOME}/.copilot" copilot
+  detect "${HOME}/.codeium/windsurf" windsurf
+  detect "${HOME}/.qwen" qwen
+  detect "${HOME}/.kimi" kimi
+  detect "${HOME}/.iflow" iflow
+
+  # 一个已知智能体都没检测到时，装到 agentskills 通用目录
+  if [ "${#TARGETS[@]}" -eq 0 ]; then
+    add_target "${HOME}/.agents/skills"
+  fi
 fi
+
+[ -d "${HOME}/.claude" ] && CLAUDE_DIR="${HOME}/.claude"
+[ -d "${HOME}/.config/opencode" ] && OPENCODE_DIR="${HOME}/.config/opencode"
 
 # 安装 skills
 for dir in "${TARGETS[@]}"; do
